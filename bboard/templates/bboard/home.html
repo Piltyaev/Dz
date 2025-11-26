@@ -1,0 +1,9 @@
+{% extends 'layout/basic.html' %}
+{% block title %}Домашняя{% endblock %}
+{% block content %}
+<div class="card shadow p-4">
+<h2>Добро пожаловать!</h2>
+<p class="lead">Это главная страница.</p>
+<a href="{% url 'login' %}" class="btn btn-primary">Логин</a>
+</div>
+{% endblock %}

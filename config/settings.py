@@ -1,0 +1,13 @@
+SECRET_KEY='dev'
+DEBUG=True
+ALLOWED_HOSTS=[]
+INSTALLED_APPS=['django.contrib.staticfiles','bboard']
+ROOT_URLCONF='config.urls'
+MIDDLEWARE=[]
+STATIC_URL='/static/'
+TEMPLATES=[{
+ 'BACKEND':'django.template.backends.django.DjangoTemplates',
+ 'DIRS':[],
+ 'APP_DIRS':True,
+ 'OPTIONS':{},
+}]
